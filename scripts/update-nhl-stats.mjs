@@ -76,7 +76,7 @@ async function main() {
             "goalie/summary",
             JSON.stringify([
                 { property: "wins", direction: "DESC" },
-                { property: "savePctg", direction: "DESC" },
+                { property: "gamesPlayed", direction: "DESC" },
                 { property: "playerId", direction: "ASC" }
             ])
         )
