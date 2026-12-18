@@ -2,10 +2,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 const SEASON_ID = "20262027";
-const FALLBACK_SEASON_ID = "20252026";
 const OUTPUT_PATH = path.resolve("data", `nhl-stats-${SEASON_ID}.json`);
 const PAGE_SIZE = 100;
 const MAX_RETRIES = 3;
+
+const NHL_TEAMS = [
+    "ANA", "BOS", "BUF", "CGY", "CAR", "CHI", "COL", "CBJ",
+    "DAL", "DET", "EDM", "FLA", "LAK", "MIN", "MTL", "NSH",
+    "NJD", "NYI", "NYR", "OTT", "PHI", "PIT", "SJS", "SEA",
+    "STL", "TBL", "TOR", "UTA", "VAN", "VGK", "WSH", "WPG"
+];
 
 function normalizePlayerName(name) {
     return String(name || "")
@@ -41,7 +47,7 @@ async function fetchJsonWithRetry(url, attempt = 1) {
                 await sleep(delay);
                 return fetchJsonWithRetry(url, attempt + 1);
             }
-            throw new Error(`HTTP ${res.status} sur ${url} ${bodyPreview ? `- ${bodyPreview.slice(0, 220)}` : ""}`);
+            throw new Error(`HTTP ${res.status} sur ${url}${bodyPreview ? ` - ${bodyPreview.slice(0, 200)}` : ""}`);
         }
 
         return res.json();
@@ -58,7 +64,7 @@ async function fetchJsonWithRetry(url, attempt = 1) {
     }
 }
 
-async function fetchAllPaginatedRows(basePath, sortArray, seasonId) {
+async function fetchAllPaginatedRows(basePath, sortArray) {
     const allRows = [];
     let start = 0;
     let total = Infinity;
@@ -69,7 +75,7 @@ async function fetchAllPaginatedRows(basePath, sortArray, seasonId) {
             isGame: "false",
             start: String(start),
             limit: String(PAGE_SIZE),
-            cayenneExp: `seasonId=${seasonId} and gameTypeId=2`
+            cayenneExp: `seasonId=${SEASON_ID} and gameTypeId=2`
         });
 
         if (Array.isArray(sortArray) && sortArray.length > 0) {
@@ -84,16 +90,12 @@ async function fetchAllPaginatedRows(basePath, sortArray, seasonId) {
             total = payload.total;
         }
 
-        if (rows.length === 0) {
-            break;
-        }
+        if (rows.length === 0) break;
 
         allRows.push(...rows);
         start += rows.length;
 
-        if (rows.length < PAGE_SIZE) {
-            break;
-        }
+        if (rows.length < PAGE_SIZE) break;
     }
 
     return allRows;
@@ -102,141 +104,167 @@ async function fetchAllPaginatedRows(basePath, sortArray, seasonId) {
 function readExistingPayload(filePath) {
     try {
         if (!fs.existsSync(filePath)) return null;
-        return JSON.parse(fs.readFileSync(filePath, "utf8"));
+        const parsed = JSON.parse(fs.readFileSync(filePath, "utf8"));
+        if (parsed?.seasonId !== SEASON_ID) return null;
+        return parsed;
     } catch {
         return null;
     }
 }
 
-async function fetchSkatersWithFallback(existingPayload) {
-    const sortSkaters = [
-        { property: "points", direction: "DESC" },
-        { property: "goals", direction: "DESC" },
-        { property: "playerId", direction: "ASC" }
-    ];
-
-    try {
-        return await fetchAllPaginatedRows("skater/summary", sortSkaters, SEASON_ID);
-    } catch (err) {
-        console.warn(`⚠️ Skaters ${SEASON_ID} refusé (${err.message}). Tentative fallback ${FALLBACK_SEASON_ID}...`);
-        try {
-            return await fetchAllPaginatedRows("skater/summary", sortSkaters, FALLBACK_SEASON_ID);
-        } catch (fallbackErr) {
-            console.warn(`⚠️ Fallback patineurs échoué (${fallbackErr.message}). Conservation des patineurs existants.`);
-            const existingPlayers = existingPayload?.players || {};
-            return Object.entries(existingPlayers)
-                .filter(([, p]) => p && p.role === "skater")
-                .map(([norm, p]) => ({
-                    __fromCache: true,
-                    norm,
-                    data: p
-                }));
-        }
-    }
+function extractLocalizedName(field) {
+    if (!field) return "";
+    if (typeof field === "string") return field;
+    return field.default || field.fr || field.en || "";
 }
 
-async function fetchGoaliesWithFallback(existingPayload) {
-    try {
-        return await fetchAllPaginatedRows(
-            "goalie/summary",
-            [{ property: "wins", direction: "DESC" }],
-            SEASON_ID
-        );
-    } catch (err) {
-        console.warn(`⚠️ Goalies ${SEASON_ID} refusé (${err.message}). Tentative fallback ${FALLBACK_SEASON_ID}...`);
-        try {
-            return await fetchAllPaginatedRows(
-                "goalie/summary",
-                [{ property: "wins", direction: "DESC" }],
-                FALLBACK_SEASON_ID
-            );
-        } catch (fallbackErr) {
-            console.warn(`⚠️ Fallback gardiens échoué (${fallbackErr.message}). Conservation des gardiens existants.`);
-            const existingPlayers = existingPayload?.players || {};
-            return Object.entries(existingPlayers)
-                .filter(([, p]) => p && p.role === "goalie")
-                .map(([norm, p]) => ({
-                    __fromCache: true,
-                    norm,
-                    data: p
-                }));
+async function fetchClubStats20262027() {
+    const players = {};
+    let skatersFetched = 0;
+    let goaliesFetched = 0;
+
+    for (const team of NHL_TEAMS) {
+        const url = `https://api-web.nhle.com/v1/club-stats/${team}/${SEASON_ID}/2`;
+        const data = await fetchJsonWithRetry(url);
+
+        const skaters = Array.isArray(data?.skaters) ? data.skaters : [];
+        const goalies = Array.isArray(data?.goalies) ? data.goalies : [];
+
+        for (const s of skaters) {
+            const fullName = `${extractLocalizedName(s.firstName)} ${extractLocalizedName(s.lastName)}`.trim();
+            const norm = normalizePlayerName(fullName);
+            if (!norm) continue;
+            const g = Number(s.goals ?? 0);
+            const a = Number(s.assists ?? 0);
+            players[norm] = {
+                role: "skater",
+                gp: Number(s.gamesPlayed ?? 0),
+                g,
+                a,
+                pts: Number(s.points ?? (g + a))
+            };
+            skatersFetched += 1;
+        }
+
+        for (const go of goalies) {
+            const fullName = `${extractLocalizedName(go.firstName)} ${extractLocalizedName(go.lastName)}`.trim();
+            const norm = normalizePlayerName(fullName);
+            if (!norm) continue;
+            players[norm] = {
+                role: "goalie",
+                gp: Number(go.gamesPlayed ?? 0),
+                w: Number(go.wins ?? 0),
+                l: Number(go.losses ?? 0),
+                ot: Number(go.overtimeLosses ?? 0),
+                so: Number(go.shutouts ?? 0),
+                pts: 0
+            };
+            goaliesFetched += 1;
         }
     }
+
+    return { players, skatersFetched, goaliesFetched };
 }
 
 async function main() {
     const existing = readExistingPayload(OUTPUT_PATH);
 
-    const [skaterRows, goalieRows] = await Promise.all([
-        fetchSkatersWithFallback(existing),
-        fetchGoaliesWithFallback(existing)
-    ]);
+    try {
+        const [skaterRows, goalieRows] = await Promise.all([
+            fetchAllPaginatedRows("skater/summary", [
+                { property: "points", direction: "DESC" },
+                { property: "goals", direction: "DESC" },
+                { property: "playerId", direction: "ASC" }
+            ]),
+            fetchAllPaginatedRows("goalie/summary", [
+                { property: "wins", direction: "DESC" },
+                { property: "gamesPlayed", direction: "DESC" },
+                { property: "playerId", direction: "ASC" }
+            ])
+        ]);
 
-    if (skaterRows.length === 0 && goalieRows.length === 0) {
-        throw new Error("Réponse vide (0 patineurs, 0 gardiens) — écriture annulée.");
-    }
-
-    const players = {};
-
-    for (const row of skaterRows) {
-        if (row.__fromCache && row.norm && row.data) {
-            players[row.norm] = row.data;
-            continue;
+        if (skaterRows.length === 0 && goalieRows.length === 0) {
+            throw new Error("Réponse REST vide pour 20262027.");
         }
-        const norm = normalizePlayerName(row.skaterFullName || row.playerName || "");
-        if (!norm) continue;
-        const g = Number(row.goals ?? 0);
-        const a = Number(row.assists ?? 0);
-        players[norm] = {
-            role: "skater",
-            gp: Number(row.gamesPlayed ?? 0),
-            g,
-            a,
-            pts: Number(row.points ?? (g + a))
-        };
-    }
 
-    for (const row of goalieRows) {
-        if (row.__fromCache && row.norm && row.data) {
-            players[row.norm] = row.data;
-            continue;
+        const players = {};
+
+        for (const row of skaterRows) {
+            const norm = normalizePlayerName(row.skaterFullName || row.playerName || "");
+            if (!norm) continue;
+            const g = Number(row.goals ?? 0);
+            const a = Number(row.assists ?? 0);
+            players[norm] = {
+                role: "skater",
+                gp: Number(row.gamesPlayed ?? 0),
+                g,
+                a,
+                pts: Number(row.points ?? (g + a))
+            };
         }
-        const norm = normalizePlayerName(row.goalieFullName || row.playerName || "");
-        if (!norm) continue;
-        const g = Number(row.goals ?? 0);
-        const a = Number(row.assists ?? 0);
-        players[norm] = {
-            role: "goalie",
-            gp: Number(row.gamesPlayed ?? 0),
-            w: Number(row.wins ?? 0),
-            l: Number(row.losses ?? 0),
-            ot: Number(row.otLosses ?? 0),
-            so: Number(row.shutouts ?? 0),
-            pts: g + a
+
+        for (const row of goalieRows) {
+            const norm = normalizePlayerName(row.goalieFullName || row.playerName || "");
+            if (!norm) continue;
+            const g = Number(row.goals ?? 0);
+            const a = Number(row.assists ?? 0);
+            players[norm] = {
+                role: "goalie",
+                gp: Number(row.gamesPlayed ?? 0),
+                w: Number(row.wins ?? 0),
+                l: Number(row.losses ?? 0),
+                ot: Number(row.otLosses ?? 0),
+                so: Number(row.shutouts ?? 0),
+                pts: g + a
+            };
+        }
+
+        if (existing && JSON.stringify(existing.players) === JSON.stringify(players)) {
+            console.log(`ℹ️ Aucun changement détecté (${SEASON_ID}, ${Object.keys(players).length} joueurs).`);
+            return;
+        }
+
+        const payload = {
+            seasonId: SEASON_ID,
+            source: "stats-rest",
+            updatedAt: new Date().toISOString(),
+            skatersFetched: skaterRows.length,
+            goaliesFetched: goalieRows.length,
+            players
         };
+
+        fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
+        fs.writeFileSync(OUTPUT_PATH, JSON.stringify(payload, null, 2), "utf8");
+        console.log(`✅ Mis à jour ${OUTPUT_PATH} via stats-rest (${Object.keys(players).length} joueurs).`);
+        return;
+    } catch (restErr) {
+        console.warn(`⚠️ stats-rest indisponible pour ${SEASON_ID} (${restErr.message}). Bascule sur api-web club-stats 2026-27...`);
     }
 
-    const samePlayers = existing && JSON.stringify(existing.players) === JSON.stringify(players);
-    if (samePlayers) {
-        console.log(`ℹ️ Aucun changement détecté dans ${OUTPUT_PATH} (${Object.keys(players).length} joueurs).`);
+    const clubData = await fetchClubStats20262027();
+    const clubCount = Object.keys(clubData.players).length;
+
+    if (clubCount === 0) {
+        throw new Error(`Impossible de récupérer les stats ${SEASON_ID} (ni stats-rest ni api-web).`);
+    }
+
+    if (existing && JSON.stringify(existing.players) === JSON.stringify(clubData.players)) {
+        console.log(`ℹ️ Aucun changement détecté (${SEASON_ID}, ${clubCount} joueurs).`);
         return;
     }
 
-    const cachedSkaterCount = skaterRows.filter((r) => r.__fromCache).length;
-    const cachedGoalieCount = goalieRows.filter((r) => r.__fromCache).length;
     const payload = {
         seasonId: SEASON_ID,
+        source: "api-web-club-stats",
         updatedAt: new Date().toISOString(),
-        skatersFetched: cachedSkaterCount > 0 ? 0 : skaterRows.length,
-        goaliesFetched: cachedGoalieCount > 0 ? 0 : goalieRows.length,
-        players
+        skatersFetched: clubData.skatersFetched,
+        goaliesFetched: clubData.goaliesFetched,
+        players: clubData.players
     };
 
     fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
     fs.writeFileSync(OUTPUT_PATH, JSON.stringify(payload, null, 2), "utf8");
-    console.log(
-        `✅ Mis à jour ${OUTPUT_PATH} (${skaterRows.length} patineurs${cachedSkaterCount ? " en cache" : ""}, ${goalieRows.length} gardiens${cachedGoalieCount ? " en cache" : ""}, ${Object.keys(players).length} joueurs uniques)`
-    );
+    console.log(`✅ Mis à jour ${OUTPUT_PATH} via api-web club-stats (${clubCount} joueurs).`);
 }
 
 main().catch((err) => {
