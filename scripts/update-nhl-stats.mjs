@@ -4,6 +4,7 @@ import path from "node:path";
 const SEASON_ID = "20262027";
 const OUTPUT_PATH = path.resolve("data", `nhl-stats-${SEASON_ID}.json`);
 const PAGE_SIZE = 100;
+const MAX_RETRIES = 3;
 
 function normalizePlayerName(name) {
     return String(name || "")
@@ -17,30 +18,60 @@ function normalizePlayerName(name) {
         .trim();
 }
 
-async function fetchJson(url) {
-    const res = await fetch(url, {
-        headers: {
-            "Accept": "application/json",
-            "User-Agent": "PoolHobbyStatsBot/1.0"
-        }
-    });
-    if (!res.ok) {
-        throw new Error(`HTTP ${res.status} sur ${url}`);
-    }
-    return res.json();
+function sleep(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function fetchAllPaginatedRows(basePath, sortJson) {
+async function fetchJsonWithRetry(url, attempt = 1) {
+    try {
+        const res = await fetch(url, {
+            headers: {
+                "Accept": "application/json, text/plain, */*",
+                "User-Agent": "Mozilla/5.0 (compatible; PoolHobbyBot/1.0)"
+            }
+        });
+
+        if (!res.ok) {
+            const bodyPreview = await res.text().catch(() => "");
+            const isRetryable = res.status === 429 || res.status >= 500;
+            if (isRetryable && attempt < MAX_RETRIES) {
+                const delay = attempt * 1500;
+                console.warn(`⚠️ HTTP ${res.status} (tentative ${attempt}/${MAX_RETRIES}), nouvel essai dans ${delay} ms...`);
+                await sleep(delay);
+                return fetchJsonWithRetry(url, attempt + 1);
+            }
+            throw new Error(`HTTP ${res.status} sur ${url} ${bodyPreview ? `- ${bodyPreview.slice(0, 180)}` : ""}`);
+        }
+
+        return res.json();
+    } catch (err) {
+        if (attempt < MAX_RETRIES && !String(err.message || "").includes("HTTP 400")) {
+            const delay = attempt * 1500;
+            console.warn(`⚠️ Erreur réseau (tentative ${attempt}/${MAX_RETRIES}), nouvel essai dans ${delay} ms...`);
+            await sleep(delay);
+            return fetchJsonWithRetry(url, attempt + 1);
+        }
+        throw err;
+    }
+}
+
+async function fetchAllPaginatedRows(basePath, sortArray) {
     const allRows = [];
     let start = 0;
     let total = Infinity;
 
     while (start < total) {
-        const encodedSort = encodeURIComponent(sortJson);
-        const cayenne = encodeURIComponent(`seasonId=${SEASON_ID} and gameTypeId=2`);
-        const url = `https://api.nhle.com/stats/rest/en/${basePath}?isAggregate=false&isGame=false&sort=${encodedSort}&start=${start}&limit=${PAGE_SIZE}&cayenneExp=${cayenne}`;
+        const params = new URLSearchParams({
+            isAggregate: "false",
+            isGame: "false",
+            sort: JSON.stringify(sortArray),
+            start: String(start),
+            limit: String(PAGE_SIZE),
+            cayenneExp: `seasonId=${SEASON_ID} and gameTypeId=2`
+        });
 
-        const payload = await fetchJson(url);
+        const url = `https://api.nhle.com/stats/rest/en/${basePath}?${params.toString()}`;
+        const payload = await fetchJsonWithRetry(url);
         const rows = Array.isArray(payload.data) ? payload.data : [];
 
         if (typeof payload.total === "number") {
@@ -62,25 +93,32 @@ async function fetchAllPaginatedRows(basePath, sortJson) {
     return allRows;
 }
 
+function readExistingPayload(filePath) {
+    try {
+        if (!fs.existsSync(filePath)) return null;
+        return JSON.parse(fs.readFileSync(filePath, "utf8"));
+    } catch {
+        return null;
+    }
+}
+
 async function main() {
     const [skaterRows, goalieRows] = await Promise.all([
-        fetchAllPaginatedRows(
-            "skater/summary",
-            JSON.stringify([
-                { property: "points", direction: "DESC" },
-                { property: "goals", direction: "DESC" },
-                { property: "playerId", direction: "ASC" }
-            ])
-        ),
-        fetchAllPaginatedRows(
-            "goalie/summary",
-            JSON.stringify([
-                { property: "wins", direction: "DESC" },
-                { property: "gamesPlayed", direction: "DESC" },
-                { property: "playerId", direction: "ASC" }
-            ])
-        )
+        fetchAllPaginatedRows("skater/summary", [
+            { property: "points", direction: "DESC" },
+            { property: "goals", direction: "DESC" },
+            { property: "playerId", direction: "ASC" }
+        ]),
+        fetchAllPaginatedRows("goalie/summary", [
+            { property: "wins", direction: "DESC" },
+            { property: "gamesPlayed", direction: "DESC" },
+            { property: "playerId", direction: "ASC" }
+        ])
     ]);
+
+    if (skaterRows.length === 0 && goalieRows.length === 0) {
+        throw new Error("Réponse vide de l'API LNH (0 patineurs, 0 gardiens) — écriture annulée.");
+    }
 
     const players = {};
 
@@ -114,6 +152,14 @@ async function main() {
         };
     }
 
+    const existing = readExistingPayload(OUTPUT_PATH);
+    const samePlayers = existing && JSON.stringify(existing.players) === JSON.stringify(players);
+
+    if (samePlayers) {
+        console.log(`ℹ️ Aucun changement détecté dans ${OUTPUT_PATH} (${Object.keys(players).length} joueurs).`);
+        return;
+    }
+
     const payload = {
         seasonId: SEASON_ID,
         updatedAt: new Date().toISOString(),
@@ -125,7 +171,7 @@ async function main() {
     fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
     fs.writeFileSync(OUTPUT_PATH, JSON.stringify(payload, null, 2), "utf8");
     console.log(
-        `Mis à jour ${OUTPUT_PATH} (${skaterRows.length} lignes patineurs, ${goalieRows.length} lignes gardiens, ${Object.keys(players).length} joueurs uniques)`
+        `✅ Mis à jour ${OUTPUT_PATH} (${skaterRows.length} lignes patineurs, ${goalieRows.length} lignes gardiens, ${Object.keys(players).length} joueurs uniques)`
     );
 }
 
