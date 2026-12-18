@@ -2,11 +2,16 @@ name: Update NHL Stats 2026-2027
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # ~17h, 20h, 22h, 23h, 0h, 1h, 2h, 7h HE (en hiver UTC-5)
+    - cron: "0 22,1,3,4,5,6,7,12 * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: write
+
+concurrency:
+  group: nhl-stats-update
+  cancel-in-progress: false
 
 jobs:
   update-stats:
@@ -32,5 +37,6 @@ jobs:
             echo "Aucun changement détecté."
           else
             git commit -m "chore: update NHL 2026-2027 stats"
+            git pull --rebase origin main
             git push
           fi
