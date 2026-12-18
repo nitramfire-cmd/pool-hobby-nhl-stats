@@ -1,7 +1,7 @@
 {
   "seasonId": "20262027",
   "source": "api-web-club-stats",
-  "updatedAt": "2026-12-18T04:59:41.683Z",
+  "updatedAt": "2026-12-18T10:57:13.620Z",
   "skatersFetched": 848,
   "goaliesFetched": 83,
   "players": {
@@ -869,7 +869,7 @@
     },
     "jordan staal": {
       "role": "skater",
-      "gp": 19,
+      "gp": 20,
       "g": 2,
       "a": 4,
       "pts": 6
@@ -883,7 +883,7 @@
     },
     "taylor hall": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 5,
       "a": 14,
       "pts": 19
@@ -897,56 +897,56 @@
     },
     "mark jankowski": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 11,
       "a": 3,
       "pts": 14
     },
     "shayne gostisbehere": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 4,
       "a": 22,
       "pts": 26
     },
     "jordan martinook": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 7,
       "a": 9,
       "pts": 16
     },
     "jaccob slavin": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 3,
       "a": 6,
       "pts": 9
     },
     "william carrier": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 3,
       "a": 14,
       "pts": 17
     },
     "nikolaj ehlers": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 7,
       "a": 16,
       "pts": 23
     },
     "sebastian aho": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 18,
       "a": 27,
       "pts": 45
     },
     "jalen chatfield": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 3,
       "a": 6,
       "pts": 9
@@ -967,21 +967,21 @@
     },
     "sean walker": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 7,
       "a": 9,
       "pts": 16
     },
     "eric robinson": {
       "role": "skater",
-      "gp": 31,
+      "gp": 32,
       "g": 5,
       "a": 9,
       "pts": 14
     },
     "k andre miller": {
       "role": "skater",
-      "gp": 32,
+      "gp": 33,
       "g": 2,
       "a": 9,
       "pts": 11
@@ -995,35 +995,35 @@
     },
     "andrei svechnikov": {
       "role": "skater",
-      "gp": 31,
+      "gp": 32,
       "g": 15,
       "a": 12,
       "pts": 27
     },
     "seth jarvis": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 5,
       "a": 15,
       "pts": 20
     },
     "alexander nikishin": {
       "role": "skater",
-      "gp": 14,
+      "gp": 15,
       "g": 3,
       "a": 4,
       "pts": 7
     },
     "logan stankoven": {
       "role": "skater",
-      "gp": 32,
+      "gp": 33,
       "g": 13,
       "a": 17,
       "pts": 30
     },
     "jackson blake": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 14,
       "a": 22,
       "pts": 36
@@ -1060,9 +1060,9 @@
     },
     "brandon bussi": {
       "role": "goalie",
-      "gp": 13,
+      "gp": 14,
       "w": 9,
-      "l": 2,
+      "l": 3,
       "ot": 2,
       "so": 1,
       "pts": 0
@@ -5579,14 +5579,14 @@
     },
     "anders lee": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 7,
       "a": 13,
       "pts": 20
     },
     "vincent trocheck": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 10,
       "a": 12,
       "pts": 22
@@ -5600,66 +5600,66 @@
     },
     "nate schmidt": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 1,
       "a": 3,
       "pts": 4
     },
     "mackenzie weegar": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 2,
       "a": 10,
       "pts": 12
     },
     "nick schmaltz": {
       "role": "skater",
-      "gp": 23,
+      "gp": 24,
       "g": 11,
       "a": 13,
       "pts": 24
     },
     "lawson crouse": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 7,
       "a": 5,
       "pts": 12
     },
     "john marino": {
       "role": "skater",
-      "gp": 13,
+      "gp": 14,
       "g": 2,
       "a": 3,
       "pts": 5
     },
     "kevin stenlund": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 3,
       "a": 8,
       "pts": 11
     },
     "clayton keller": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 8,
-      "a": 30,
-      "pts": 38
+      "a": 31,
+      "pts": 39
     },
     "andrew peeke": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 4,
       "a": 8,
       "pts": 12
     },
     "mikhail sergachev": {
       "role": "skater",
-      "gp": 28,
+      "gp": 29,
       "g": 7,
-      "a": 19,
-      "pts": 26
+      "a": 20,
+      "pts": 27
     },
     "michael carcone": {
       "role": "skater",
@@ -5670,7 +5670,7 @@
     },
     "kailer yamamoto": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 3,
       "a": 11,
       "pts": 14
@@ -5684,14 +5684,14 @@
     },
     "barrett hayton": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 5,
       "a": 12,
       "pts": 17
     },
     "jack mcbain": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 4,
       "a": 9,
       "pts": 13
@@ -5712,17 +5712,17 @@
     },
     "dylan guenther": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 10,
       "a": 13,
       "pts": 23
     },
     "logan cooley": {
       "role": "skater",
-      "gp": 32,
-      "g": 17,
+      "gp": 33,
+      "g": 18,
       "a": 20,
-      "pts": 37
+      "pts": 38
     },
     "artem duda": {
       "role": "skater",
@@ -5733,7 +5733,7 @@
     },
     "dmitri simashev": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 9,
       "a": 4,
       "pts": 13
@@ -5761,18 +5761,18 @@
     },
     "yegor borikov": {
       "role": "skater",
-      "gp": 9,
+      "gp": 10,
       "g": 1,
       "a": 0,
       "pts": 1
     },
     "karel vejmelka": {
       "role": "goalie",
-      "gp": 24,
-      "w": 13,
+      "gp": 25,
+      "w": 14,
       "l": 8,
       "ot": 2,
-      "so": 3,
+      "so": 4,
       "pts": 0
     },
     "sebastian cossa": {
