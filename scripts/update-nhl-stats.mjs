@@ -101,6 +101,41 @@ async function fetchAllPaginatedRows(basePath, sortArray) {
     return allRows;
 }
 
+async function fetchGoalieScoringMap() {
+    const scoringById = new Map();
+    const scoringByName = new Map();
+
+    try {
+        const rows = await fetchAllPaginatedRows("goalie/skaterStats", [
+            { property: "points", direction: "DESC" },
+            { property: "playerId", direction: "ASC" }
+        ]);
+
+        for (const row of rows) {
+            const g = Number(row.goals ?? 0);
+            const a = Number(row.assists ?? 0);
+            const pts = Number(row.points ?? (g + a));
+            const entry = {
+                g: Number.isFinite(g) ? g : 0,
+                a: Number.isFinite(a) ? a : 0,
+                pts: Number.isFinite(pts) ? pts : ((Number.isFinite(g) ? g : 0) + (Number.isFinite(a) ? a : 0))
+            };
+
+            if (row.playerId != null) {
+                scoringById.set(Number(row.playerId), entry);
+            }
+            const norm = normalizePlayerName(row.goalieFullName || row.skaterFullName || row.playerName || "");
+            if (norm) {
+                scoringByName.set(norm, entry);
+            }
+        }
+    } catch (err) {
+        console.warn(`⚠️ goalie/skaterStats indisponible (${err.message}). Repli sur les champs du résumé gardien.`);
+    }
+
+    return { scoringById, scoringByName };
+}
+
 function readExistingPayload(filePath) {
     try {
         if (!fs.existsSync(filePath)) return null;
@@ -150,6 +185,10 @@ async function fetchClubStats20262027() {
             const fullName = `${extractLocalizedName(go.firstName)} ${extractLocalizedName(go.lastName)}`.trim();
             const norm = normalizePlayerName(fullName);
             if (!norm) continue;
+            const g = Number(go.goals ?? 0);
+            const a = Number(go.assists ?? 0);
+            const safeG = Number.isFinite(g) ? g : 0;
+            const safeA = Number.isFinite(a) ? a : 0;
             players[norm] = {
                 role: "goalie",
                 gp: Number(go.gamesPlayed ?? 0),
@@ -157,7 +196,9 @@ async function fetchClubStats20262027() {
                 l: Number(go.losses ?? 0),
                 ot: Number(go.overtimeLosses ?? 0),
                 so: Number(go.shutouts ?? 0),
-                pts: 0
+                g: safeG,
+                a: safeA,
+                pts: safeG + safeA
             };
             goaliesFetched += 1;
         }
@@ -170,7 +211,7 @@ async function main() {
     const existing = readExistingPayload(OUTPUT_PATH);
 
     try {
-        const [skaterRows, goalieRows] = await Promise.all([
+        const [skaterRows, goalieRows, goalieScoring] = await Promise.all([
             fetchAllPaginatedRows("skater/summary", [
                 { property: "points", direction: "DESC" },
                 { property: "goals", direction: "DESC" },
@@ -180,7 +221,8 @@ async function main() {
                 { property: "wins", direction: "DESC" },
                 { property: "gamesPlayed", direction: "DESC" },
                 { property: "playerId", direction: "ASC" }
-            ])
+            ]),
+            fetchGoalieScoringMap()
         ]);
 
         if (skaterRows.length === 0 && goalieRows.length === 0) {
@@ -206,8 +248,16 @@ async function main() {
         for (const row of goalieRows) {
             const norm = normalizePlayerName(row.goalieFullName || row.playerName || "");
             if (!norm) continue;
-            const g = Number(row.goals ?? 0);
-            const a = Number(row.assists ?? 0);
+
+            const byId = row.playerId != null ? goalieScoring.scoringById.get(Number(row.playerId)) : null;
+            const byName = goalieScoring.scoringByName.get(norm);
+            const scoring = byId || byName;
+
+            const g = Number(row.goals ?? scoring?.g ?? 0);
+            const a = Number(row.assists ?? scoring?.a ?? 0);
+            const safeG = Number.isFinite(g) ? g : 0;
+            const safeA = Number.isFinite(a) ? a : 0;
+
             players[norm] = {
                 role: "goalie",
                 gp: Number(row.gamesPlayed ?? 0),
@@ -215,7 +265,9 @@ async function main() {
                 l: Number(row.losses ?? 0),
                 ot: Number(row.otLosses ?? 0),
                 so: Number(row.shutouts ?? 0),
-                pts: g + a
+                g: safeG,
+                a: safeA,
+                pts: safeG + safeA
             };
         }
 
