@@ -1,7 +1,7 @@
 {
   "seasonId": "20262027",
   "source": "api-web-club-stats",
-  "updatedAt": "2026-12-23T07:51:00.394Z",
+  "updatedAt": "2026-12-23T23:44:59.370Z",
   "skatersFetched": 854,
   "goaliesFetched": 86,
   "players": {
@@ -1604,8 +1604,8 @@
       "role": "skater",
       "gp": 36,
       "g": 9,
-      "a": 24,
-      "pts": 33
+      "a": 25,
+      "pts": 34
     },
     "ivan provorov": {
       "role": "skater",
