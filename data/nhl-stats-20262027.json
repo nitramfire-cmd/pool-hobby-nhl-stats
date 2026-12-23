@@ -1,8 +1,8 @@
 {
   "seasonId": "20262027",
   "source": "api-web-club-stats",
-  "updatedAt": "2026-12-22T07:57:43.481Z",
-  "skatersFetched": 852,
+  "updatedAt": "2026-12-23T03:39:59.453Z",
+  "skatersFetched": 854,
   "goaliesFetched": 86,
   "players": {
     "alex killorn": {
@@ -236,7 +236,7 @@
     },
     "sean kuraly": {
       "role": "skater",
-      "gp": 20,
+      "gp": 21,
       "g": 2,
       "a": 3,
       "pts": 5
@@ -250,7 +250,7 @@
     },
     "connor clifton": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 0,
       "a": 4,
       "pts": 4
@@ -271,17 +271,17 @@
     },
     "david pastrnak": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 11,
-      "a": 24,
-      "pts": 35
+      "a": 25,
+      "pts": 36
     },
     "pavel zacha": {
       "role": "skater",
-      "gp": 35,
-      "g": 7,
+      "gp": 36,
+      "g": 8,
       "a": 18,
-      "pts": 25
+      "pts": 26
     },
     "will borgen": {
       "role": "skater",
@@ -292,10 +292,10 @@
     },
     "charlie mcavoy": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 4,
-      "a": 18,
-      "pts": 22
+      "a": 19,
+      "pts": 23
     },
     "michael eyssimont": {
       "role": "skater",
@@ -306,56 +306,56 @@
     },
     "tanner jeannot": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 2,
       "a": 6,
       "pts": 8
     },
     "morgan geekie": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 12,
       "a": 21,
       "pts": 33
     },
     "casey mittelstadt": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 12,
       "a": 10,
       "pts": 22
     },
     "henri jokiharju": {
       "role": "skater",
-      "gp": 2,
+      "gp": 3,
       "g": 0,
       "a": 0,
       "pts": 0
     },
     "mark kastelic": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 5,
       "a": 5,
       "pts": 10
     },
     "jonathan aspirot": {
       "role": "skater",
-      "gp": 13,
+      "gp": 14,
       "g": 2,
       "a": 1,
       "pts": 3
     },
     "jj peterka": {
       "role": "skater",
-      "gp": 36,
-      "g": 11,
+      "gp": 37,
+      "g": 12,
       "a": 17,
-      "pts": 28
+      "pts": 29
     },
     "marat khusnutdinov": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 6,
       "a": 5,
       "pts": 11
@@ -369,7 +369,7 @@
     },
     "mason lohrei": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 4,
       "a": 11,
       "pts": 15
@@ -383,21 +383,21 @@
     },
     "frederic brunet": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 1,
-      "a": 7,
-      "pts": 8
+      "a": 8,
+      "pts": 9
     },
     "fraser minten": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 11,
       "a": 9,
       "pts": 20
     },
     "matthew poitras": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 7,
       "a": 4,
       "pts": 11
@@ -411,7 +411,7 @@
     },
     "james hagens": {
       "role": "skater",
-      "gp": 28,
+      "gp": 29,
       "g": 8,
       "a": 10,
       "pts": 18
@@ -429,9 +429,9 @@
     },
     "jeremy swayman": {
       "role": "goalie",
-      "gp": 26,
+      "gp": 27,
       "w": 13,
-      "l": 12,
+      "l": 13,
       "ot": 1,
       "so": 1,
       "g": 0,
@@ -447,10 +447,10 @@
     },
     "sam carrick": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 0,
-      "a": 2,
-      "pts": 2
+      "a": 3,
+      "pts": 3
     },
     "matt grzelcyk": {
       "role": "skater",
@@ -475,42 +475,42 @@
     },
     "beck malenstyn": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 2,
-      "a": 2,
-      "pts": 4
+      "a": 3,
+      "pts": 5
     },
     "tage thompson": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 21,
       "a": 19,
       "pts": 40
     },
     "justin danforth": {
       "role": "skater",
-      "gp": 9,
+      "gp": 10,
       "g": 0,
-      "a": 1,
-      "pts": 1
+      "a": 2,
+      "pts": 2
     },
     "conor timmins": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 0,
       "a": 3,
       "pts": 3
     },
     "josh norris": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 9,
       "a": 7,
       "pts": 16
     },
     "ryan mcleod": {
       "role": "skater",
-      "gp": 6,
+      "gp": 7,
       "g": 0,
       "a": 0,
       "pts": 0
@@ -524,17 +524,17 @@
     },
     "rasmus dahlin": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 9,
-      "a": 22,
-      "pts": 31
+      "a": 24,
+      "pts": 33
     },
     "peyton krebs": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 2,
-      "a": 12,
-      "pts": 14
+      "a": 13,
+      "pts": 15
     },
     "louis crevier": {
       "role": "skater",
@@ -552,35 +552,35 @@
     },
     "jack quinn": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 18,
       "a": 16,
       "pts": 34
     },
     "josh doan": {
       "role": "skater",
-      "gp": 36,
-      "g": 7,
-      "a": 7,
-      "pts": 14
+      "gp": 37,
+      "g": 8,
+      "a": 8,
+      "pts": 16
     },
     "owen power": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 5,
       "a": 19,
       "pts": 24
     },
     "olen zellweger": {
       "role": "skater",
-      "gp": 35,
-      "g": 3,
+      "gp": 36,
+      "g": 4,
       "a": 7,
-      "pts": 10
+      "pts": 11
     },
     "tyson kozak": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 1,
       "a": 3,
       "pts": 4
@@ -601,21 +601,28 @@
     },
     "zach benson": {
       "role": "skater",
-      "gp": 34,
-      "g": 12,
+      "gp": 35,
+      "g": 13,
       "a": 26,
-      "pts": 38
+      "pts": 39
+    },
+    "jason polin": {
+      "role": "skater",
+      "gp": 1,
+      "g": 1,
+      "a": 0,
+      "pts": 1
     },
     "zach metsa": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 1,
       "a": 4,
       "pts": 5
     },
     "konsta helenius": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 4,
       "a": 6,
       "pts": 10
@@ -644,8 +651,8 @@
     },
     "colten ellis": {
       "role": "goalie",
-      "gp": 13,
-      "w": 6,
+      "gp": 14,
+      "w": 7,
       "l": 4,
       "ot": 1,
       "so": 1,
@@ -1546,10 +1553,10 @@
     },
     "charlie coyle": {
       "role": "skater",
-      "gp": 35,
-      "g": 10,
-      "a": 13,
-      "pts": 23
+      "gp": 36,
+      "g": 11,
+      "a": 14,
+      "pts": 25
     },
     "erik gudbranson": {
       "role": "skater",
@@ -1560,10 +1567,10 @@
     },
     "damon severson": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 5,
-      "a": 11,
-      "pts": 16
+      "a": 12,
+      "pts": 17
     },
     "carson soucy": {
       "role": "skater",
@@ -1574,17 +1581,17 @@
     },
     "sean monahan": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 2,
       "a": 9,
       "pts": 11
     },
     "valeri nichushkin": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 4,
-      "a": 17,
-      "pts": 21
+      "a": 18,
+      "pts": 22
     },
     "danton heinen": {
       "role": "skater",
@@ -1595,24 +1602,24 @@
     },
     "zach werenski": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 9,
       "a": 24,
       "pts": 33
     },
     "ivan provorov": {
       "role": "skater",
-      "gp": 24,
-      "g": 2,
-      "a": 3,
-      "pts": 5
+      "gp": 25,
+      "g": 3,
+      "a": 4,
+      "pts": 7
     },
     "conor garland": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 1,
-      "a": 3,
-      "pts": 4
+      "a": 4,
+      "pts": 5
     },
     "steven lorentz": {
       "role": "skater",
@@ -1630,7 +1637,7 @@
     },
     "dante fabbro": {
       "role": "skater",
-      "gp": 23,
+      "gp": 24,
       "g": 0,
       "a": 1,
       "pts": 1
@@ -1644,21 +1651,21 @@
     },
     "isac lundestrom": {
       "role": "skater",
-      "gp": 15,
+      "gp": 16,
       "g": 2,
       "a": 1,
       "pts": 3
     },
     "jake christiansen": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 2,
       "a": 6,
       "pts": 8
     },
     "dmitri voronkov": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 1,
       "a": 5,
       "pts": 6
@@ -1672,42 +1679,42 @@
     },
     "mikael pyyhtia": {
       "role": "skater",
-      "gp": 13,
+      "gp": 14,
       "g": 1,
       "a": 2,
       "pts": 3
     },
     "kent johnson": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 11,
-      "a": 19,
-      "pts": 30
+      "a": 20,
+      "pts": 31
     },
     "cole sillinger": {
       "role": "skater",
-      "gp": 35,
-      "g": 7,
+      "gp": 36,
+      "g": 8,
       "a": 6,
-      "pts": 13
+      "pts": 14
     },
     "matthew knies": {
       "role": "skater",
-      "gp": 35,
-      "g": 10,
+      "gp": 36,
+      "g": 11,
       "a": 12,
-      "pts": 22
+      "pts": 23
     },
     "luca del bel belluz": {
       "role": "skater",
-      "gp": 26,
+      "gp": 27,
       "g": 6,
       "a": 6,
       "pts": 12
     },
     "denton mateychuk": {
       "role": "skater",
-      "gp": 31,
+      "gp": 32,
       "g": 5,
       "a": 7,
       "pts": 12
@@ -1721,7 +1728,7 @@
     },
     "jack williams": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 0,
       "a": 3,
       "pts": 3
@@ -1739,8 +1746,8 @@
     },
     "jet greaves": {
       "role": "goalie",
-      "gp": 18,
-      "w": 6,
+      "gp": 19,
+      "w": 7,
       "l": 11,
       "ot": 0,
       "so": 1,
@@ -1954,42 +1961,42 @@
     },
     "justin faulk": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 6,
       "a": 9,
       "pts": 15
     },
     "andrew copp": {
       "role": "skater",
-      "gp": 36,
-      "g": 7,
+      "gp": 37,
+      "g": 8,
       "a": 12,
-      "pts": 19
+      "pts": 20
     },
     "j t compher": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 8,
-      "a": 6,
-      "pts": 14
+      "a": 8,
+      "pts": 16
     },
     "dylan larkin": {
       "role": "skater",
-      "gp": 13,
-      "g": 5,
-      "a": 5,
-      "pts": 10
+      "gp": 14,
+      "g": 6,
+      "a": 6,
+      "pts": 12
     },
     "viktor arvidsson": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 10,
       "a": 15,
       "pts": 25
     },
     "keegan kolesar": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 3,
       "a": 2,
       "pts": 5
@@ -2003,10 +2010,10 @@
     },
     "alex debrincat": {
       "role": "skater",
-      "gp": 36,
-      "g": 13,
-      "a": 13,
-      "pts": 26
+      "gp": 37,
+      "g": 14,
+      "a": 14,
+      "pts": 28
     },
     "michael rasmussen": {
       "role": "skater",
@@ -2045,63 +2052,63 @@
     },
     "moritz seider": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 1,
-      "a": 20,
-      "pts": 21
+      "a": 21,
+      "pts": 22
     },
     "albert johansson": {
       "role": "skater",
-      "gp": 25,
-      "g": 0,
+      "gp": 26,
+      "g": 1,
       "a": 5,
-      "pts": 5
+      "pts": 6
     },
     "lucas raymond": {
       "role": "skater",
-      "gp": 36,
-      "g": 13,
-      "a": 22,
-      "pts": 35
+      "gp": 37,
+      "g": 14,
+      "a": 23,
+      "pts": 37
     },
     "william wallinder": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 2,
-      "a": 5,
-      "pts": 7
+      "a": 6,
+      "pts": 8
     },
     "simon edvinsson": {
       "role": "skater",
-      "gp": 6,
+      "gp": 7,
       "g": 1,
-      "a": 2,
-      "pts": 3
+      "a": 4,
+      "pts": 5
     },
     "carter mazur": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 2,
       "a": 4,
       "pts": 6
     },
     "marco kasper": {
       "role": "skater",
-      "gp": 19,
-      "g": 2,
+      "gp": 20,
+      "g": 3,
       "a": 5,
-      "pts": 7
+      "pts": 8
     },
     "anton johansson": {
       "role": "skater",
-      "gp": 34,
+      "gp": 35,
       "g": 2,
       "a": 4,
       "pts": 6
     },
     "nate danielson": {
       "role": "skater",
-      "gp": 20,
+      "gp": 21,
       "g": 0,
       "a": 2,
       "pts": 2
@@ -2115,17 +2122,17 @@
     },
     "emmitt finnie": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 12,
       "a": 8,
       "pts": 20
     },
     "michael brandsegg nygard": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 6,
-      "a": 9,
-      "pts": 15
+      "a": 10,
+      "pts": 16
     },
     "john gibson": {
       "role": "goalie",
@@ -2151,8 +2158,8 @@
     },
     "michal postava": {
       "role": "goalie",
-      "gp": 6,
-      "w": 4,
+      "gp": 7,
+      "w": 5,
       "l": 0,
       "ot": 1,
       "so": 1,
@@ -2994,49 +3001,49 @@
     },
     "chris kreider": {
       "role": "skater",
-      "gp": 19,
+      "gp": 20,
       "g": 3,
-      "a": 6,
-      "pts": 9
+      "a": 7,
+      "pts": 10
     },
     "phillip danault": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 4,
       "a": 6,
       "pts": 10
     },
     "mike matheson": {
       "role": "skater",
-      "gp": 14,
+      "gp": 15,
       "g": 1,
       "a": 5,
       "pts": 6
     },
     "josh anderson": {
       "role": "skater",
-      "gp": 28,
+      "gp": 29,
       "g": 8,
       "a": 4,
       "pts": 12
     },
     "jake evans": {
       "role": "skater",
-      "gp": 37,
-      "g": 4,
+      "gp": 38,
+      "g": 5,
       "a": 7,
-      "pts": 11
+      "pts": 12
     },
     "alexandre carrier": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 1,
       "a": 8,
       "pts": 9
     },
     "nick suzuki": {
       "role": "skater",
-      "gp": 31,
+      "gp": 32,
       "g": 14,
       "a": 21,
       "pts": 35
@@ -3050,14 +3057,14 @@
     },
     "noah dobson": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 2,
       "a": 9,
       "pts": 11
     },
     "cole caufield": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 15,
       "a": 12,
       "pts": 27
@@ -3071,7 +3078,7 @@
     },
     "alex newhook": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 8,
       "a": 9,
       "pts": 17
@@ -3092,42 +3099,42 @@
     },
     "zachary bolduc": {
       "role": "skater",
-      "gp": 30,
-      "g": 8,
+      "gp": 31,
+      "g": 9,
       "a": 3,
-      "pts": 11
+      "pts": 12
     },
     "oliver kapanen": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 7,
-      "a": 5,
-      "pts": 12
+      "a": 6,
+      "pts": 13
     },
     "arber xhekaj": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 1,
       "a": 4,
       "pts": 5
     },
     "owen beck": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 2,
       "a": 4,
       "pts": 6
     },
     "lane hutson": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 6,
-      "a": 28,
-      "pts": 34
+      "a": 30,
+      "pts": 36
     },
     "juraj slafkovsky": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 7,
       "a": 19,
       "pts": 26
@@ -3141,10 +3148,10 @@
     },
     "david reinbacher": {
       "role": "skater",
-      "gp": 10,
+      "gp": 11,
       "g": 0,
-      "a": 3,
-      "pts": 3
+      "a": 4,
+      "pts": 4
     },
     "florian xhekaj": {
       "role": "skater",
@@ -3173,10 +3180,10 @@
     },
     "jacob fowler": {
       "role": "goalie",
-      "gp": 22,
+      "gp": 23,
       "w": 12,
       "l": 6,
-      "ot": 4,
+      "ot": 5,
       "so": 2,
       "g": 0,
       "a": 0,
@@ -3385,14 +3392,14 @@
     },
     "brenden dillon": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 1,
       "a": 2,
       "pts": 3
     },
     "dougie hamilton": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 2,
       "a": 15,
       "pts": 17
@@ -3406,7 +3413,7 @@
     },
     "connor brown": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 14,
       "a": 11,
       "pts": 25
@@ -3420,28 +3427,28 @@
     },
     "anthony mantha": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 6,
       "a": 5,
       "pts": 11
     },
     "jonas siegenthaler": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 1,
       "a": 13,
       "pts": 14
     },
     "timo meier": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 16,
       "a": 13,
       "pts": 29
     },
     "evan rodrigues": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 8,
       "a": 7,
       "pts": 15
@@ -3455,31 +3462,31 @@
     },
     "jesper bratt": {
       "role": "skater",
-      "gp": 32,
+      "gp": 33,
       "g": 4,
-      "a": 20,
-      "pts": 24
+      "a": 21,
+      "pts": 25
     },
     "cody glass": {
       "role": "skater",
-      "gp": 32,
+      "gp": 33,
       "g": 3,
       "a": 6,
       "pts": 9
     },
     "nico hischier": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 19,
       "a": 16,
       "pts": 35
     },
     "jesper boqvist": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 8,
-      "a": 7,
-      "pts": 15
+      "a": 8,
+      "pts": 16
     },
     "johnathan kovacevic": {
       "role": "skater",
@@ -3490,17 +3497,17 @@
     },
     "declan chisholm": {
       "role": "skater",
-      "gp": 34,
+      "gp": 35,
       "g": 4,
       "a": 4,
       "pts": 8
     },
     "jack hughes": {
       "role": "skater",
-      "gp": 37,
-      "g": 17,
+      "gp": 38,
+      "g": 18,
       "a": 33,
-      "pts": 50
+      "pts": 51
     },
     "vladislav kolyachonok": {
       "role": "skater",
@@ -3511,7 +3518,7 @@
     },
     "arseny gritsyuk": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 15,
       "a": 20,
       "pts": 35
@@ -3525,17 +3532,17 @@
     },
     "luke evangelista": {
       "role": "skater",
-      "gp": 34,
+      "gp": 35,
       "g": 8,
       "a": 18,
       "pts": 26
     },
     "luke hughes": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 14,
-      "a": 14,
-      "pts": 28
+      "a": 15,
+      "pts": 29
     },
     "marc mclaughlin": {
       "role": "skater",
@@ -3546,7 +3553,7 @@
     },
     "amadeus lombardi": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 0,
       "a": 7,
       "pts": 7
@@ -3567,10 +3574,10 @@
     },
     "anton silaev": {
       "role": "skater",
-      "gp": 13,
-      "g": 0,
+      "gp": 14,
+      "g": 1,
       "a": 2,
-      "pts": 2
+      "pts": 3
     },
     "jake allen": {
       "role": "goalie",
@@ -3585,9 +3592,9 @@
     },
     "connor hellebuyck": {
       "role": "goalie",
-      "gp": 20,
+      "gp": 21,
       "w": 16,
-      "l": 3,
+      "l": 4,
       "ot": 0,
       "so": 1,
       "g": 0,
@@ -3614,52 +3621,52 @@
     },
     "brayden schenn": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 8,
-      "a": 13,
-      "pts": 21
+      "a": 14,
+      "pts": 22
     },
     "casey cizikas": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 2,
       "a": 5,
       "pts": 7
     },
     "ondrej palat": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 5,
-      "a": 6,
-      "pts": 11
+      "a": 7,
+      "pts": 12
     },
     "jean gabriel pageau": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 4,
       "a": 9,
       "pts": 13
     },
     "scott mayfield": {
       "role": "skater",
-      "gp": 14,
+      "gp": 15,
       "g": 0,
       "a": 0,
       "pts": 0
     },
     "adam pelech": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 2,
       "a": 3,
       "pts": 5
     },
     "ben hutton": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 2,
-      "a": 4,
-      "pts": 6
+      "a": 5,
+      "pts": 7
     },
     "anthony duclair": {
       "role": "skater",
@@ -3691,24 +3698,24 @@
     },
     "pierre engvall": {
       "role": "skater",
-      "gp": 3,
+      "gp": 4,
       "g": 0,
-      "a": 0,
-      "pts": 0
+      "a": 1,
+      "pts": 1
     },
     "mathew barzal": {
       "role": "skater",
-      "gp": 18,
+      "gp": 19,
       "g": 4,
       "a": 9,
       "pts": 13
     },
     "logan stanley": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 1,
-      "a": 8,
-      "pts": 9
+      "a": 9,
+      "pts": 10
     },
     "alexander romanov": {
       "role": "skater",
@@ -3719,21 +3726,21 @@
     },
     "kyle maclean": {
       "role": "skater",
-      "gp": 9,
-      "g": 0,
+      "gp": 10,
+      "g": 1,
       "a": 0,
-      "pts": 0
+      "pts": 1
     },
     "simon holmstrom": {
       "role": "skater",
-      "gp": 36,
-      "g": 11,
-      "a": 12,
-      "pts": 23
+      "gp": 37,
+      "g": 12,
+      "a": 13,
+      "pts": 25
     },
     "matias maccelli": {
       "role": "skater",
-      "gp": 27,
+      "gp": 28,
       "g": 4,
       "a": 11,
       "pts": 15
@@ -3747,24 +3754,24 @@
     },
     "emil heineman": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 5,
       "a": 10,
       "pts": 15
     },
     "matthew kessel": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 1,
       "a": 6,
       "pts": 7
     },
     "quinn finley": {
       "role": "skater",
-      "gp": 5,
-      "g": 2,
-      "a": 1,
-      "pts": 3
+      "gp": 6,
+      "g": 3,
+      "a": 2,
+      "pts": 5
     },
     "calum ritchie": {
       "role": "skater",
@@ -3775,22 +3782,22 @@
     },
     "matthew schaefer": {
       "role": "skater",
-      "gp": 36,
-      "g": 11,
+      "gp": 37,
+      "g": 13,
       "a": 22,
-      "pts": 33
+      "pts": 35
     },
     "victor eklund": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 9,
-      "a": 8,
-      "pts": 17
+      "a": 9,
+      "pts": 18
     },
     "semyon varlamov": {
       "role": "goalie",
-      "gp": 13,
-      "w": 3,
+      "gp": 14,
+      "w": 4,
       "l": 4,
       "ot": 4,
       "so": 0,
@@ -3818,21 +3825,21 @@
     },
     "vladimir tarasenko": {
       "role": "skater",
-      "gp": 8,
-      "g": 1,
+      "gp": 9,
+      "g": 2,
       "a": 3,
-      "pts": 4
+      "pts": 5
     },
     "mika zibanejad": {
       "role": "skater",
-      "gp": 36,
-      "g": 12,
+      "gp": 37,
+      "g": 13,
       "a": 20,
-      "pts": 32
+      "pts": 33
     },
     "j t miller": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 9,
       "a": 24,
       "pts": 33
@@ -3853,7 +3860,7 @@
     },
     "marcus pettersson": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 1,
       "a": 7,
       "pts": 8
@@ -3867,14 +3874,14 @@
     },
     "vladislav gavrikov": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 3,
       "a": 11,
       "pts": 14
     },
     "adam fox": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 3,
       "a": 34,
       "pts": 37
@@ -3895,10 +3902,10 @@
     },
     "sean durzi": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 2,
-      "a": 5,
-      "pts": 7
+      "a": 6,
+      "pts": 8
     },
     "joseph veleno": {
       "role": "skater",
@@ -3909,35 +3916,35 @@
     },
     "matthew robertson": {
       "role": "skater",
-      "gp": 13,
+      "gp": 14,
       "g": 0,
-      "a": 0,
-      "pts": 0
+      "a": 1,
+      "pts": 1
     },
     "pavel dorofeyev": {
       "role": "skater",
-      "gp": 23,
-      "g": 6,
-      "a": 6,
-      "pts": 12
+      "gp": 24,
+      "g": 7,
+      "a": 7,
+      "pts": 14
     },
     "tye kartye": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 10,
-      "a": 8,
-      "pts": 18
+      "a": 9,
+      "pts": 19
     },
     "alexis lafreniere": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 16,
-      "a": 21,
-      "pts": 37
+      "a": 22,
+      "pts": 38
     },
     "will cuylle": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 13,
       "a": 9,
       "pts": 22
@@ -3951,21 +3958,21 @@
     },
     "scott morrow": {
       "role": "skater",
-      "gp": 22,
+      "gp": 23,
       "g": 1,
       "a": 3,
       "pts": 4
     },
     "jaroslav chmelar": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 2,
       "a": 2,
       "pts": 4
     },
     "noah laba": {
       "role": "skater",
-      "gp": 37,
+      "gp": 38,
       "g": 1,
       "a": 8,
       "pts": 9
@@ -3979,10 +3986,10 @@
     },
     "gabe perreault": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 8,
-      "a": 5,
-      "pts": 13
+      "a": 6,
+      "pts": 14
     },
     "cole beaudoin": {
       "role": "skater",
@@ -4011,8 +4018,8 @@
     },
     "joonas korpisalo": {
       "role": "goalie",
-      "gp": 11,
-      "w": 6,
+      "gp": 12,
+      "w": 7,
       "l": 4,
       "ot": 1,
       "so": 1,
@@ -4520,28 +4527,28 @@
     },
     "sidney crosby": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 11,
       "a": 14,
       "pts": 25
     },
     "kris letang": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 3,
       "a": 13,
       "pts": 16
     },
     "erik karlsson": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 6,
-      "a": 26,
-      "pts": 32
+      "a": 27,
+      "pts": 33
     },
     "bryan rust": {
       "role": "skater",
-      "gp": 17,
+      "gp": 18,
       "g": 4,
       "a": 5,
       "pts": 9
@@ -4562,7 +4569,7 @@
     },
     "tommy novak": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 13,
       "a": 11,
       "pts": 24
@@ -4576,14 +4583,14 @@
     },
     "connor dewar": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 3,
       "a": 9,
       "pts": 12
     },
     "spencer stastney": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 1,
       "a": 4,
       "pts": 5
@@ -4597,28 +4604,28 @@
     },
     "kaedan korczak": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 0,
       "a": 15,
       "pts": 15
     },
     "nick robertson": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 7,
-      "a": 3,
-      "pts": 10
+      "a": 4,
+      "pts": 11
     },
     "elmer soderblom": {
       "role": "skater",
-      "gp": 7,
-      "g": 0,
+      "gp": 8,
+      "g": 1,
       "a": 2,
-      "pts": 2
+      "pts": 3
     },
     "hendrix lapierre": {
       "role": "skater",
-      "gp": 29,
+      "gp": 30,
       "g": 6,
       "a": 6,
       "pts": 12
@@ -4639,10 +4646,10 @@
     },
     "ville koivunen": {
       "role": "skater",
-      "gp": 32,
+      "gp": 33,
       "g": 3,
-      "a": 9,
-      "pts": 12
+      "a": 10,
+      "pts": 13
     },
     "avery hayes": {
       "role": "skater",
@@ -4653,17 +4660,24 @@
     },
     "declan carlile": {
       "role": "skater",
-      "gp": 31,
+      "gp": 32,
       "g": 3,
-      "a": 6,
-      "pts": 9
+      "a": 7,
+      "pts": 10
     },
     "rutger mcgroarty": {
       "role": "skater",
-      "gp": 20,
-      "g": 4,
+      "gp": 21,
+      "g": 5,
       "a": 5,
-      "pts": 9
+      "pts": 10
+    },
+    "nick blankenburg": {
+      "role": "skater",
+      "gp": 8,
+      "g": 1,
+      "a": 0,
+      "pts": 1
     },
     "andrei kuzmenko": {
       "role": "skater",
@@ -4674,21 +4688,21 @@
     },
     "atley calvert": {
       "role": "skater",
-      "gp": 10,
+      "gp": 11,
       "g": 3,
-      "a": 1,
-      "pts": 4
+      "a": 2,
+      "pts": 5
     },
     "bill zonnon": {
       "role": "skater",
-      "gp": 1,
+      "gp": 2,
       "g": 0,
-      "a": 0,
-      "pts": 0
+      "a": 1,
+      "pts": 1
     },
     "ben kindel": {
       "role": "skater",
-      "gp": 33,
+      "gp": 34,
       "g": 7,
       "a": 15,
       "pts": 22
@@ -4706,9 +4720,9 @@
     },
     "sergei murashov": {
       "role": "goalie",
-      "gp": 15,
+      "gp": 16,
       "w": 6,
-      "l": 7,
+      "l": 8,
       "ot": 2,
       "so": 0,
       "g": 0,
@@ -5555,10 +5569,10 @@
     },
     "john tavares": {
       "role": "skater",
-      "gp": 28,
-      "g": 7,
+      "gp": 29,
+      "g": 8,
       "a": 11,
-      "pts": 18
+      "pts": 19
     },
     "oliver ekman larsson": {
       "role": "skater",
@@ -5576,91 +5590,91 @@
     },
     "morgan rielly": {
       "role": "skater",
-      "gp": 34,
+      "gp": 35,
       "g": 3,
-      "a": 14,
-      "pts": 17
+      "a": 15,
+      "pts": 18
     },
     "colton sissons": {
       "role": "skater",
-      "gp": 31,
+      "gp": 32,
       "g": 5,
       "a": 5,
       "pts": 10
     },
     "teddy blueger": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 4,
       "a": 3,
       "pts": 7
     },
     "jake mccabe": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 1,
-      "a": 6,
-      "pts": 7
+      "a": 7,
+      "pts": 8
     },
     "nick paul": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 4,
       "a": 8,
       "pts": 12
     },
     "dakota mermis": {
       "role": "skater",
-      "gp": 15,
+      "gp": 16,
       "g": 0,
       "a": 2,
       "pts": 2
     },
     "william nylander": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 12,
-      "a": 16,
-      "pts": 28
+      "a": 17,
+      "pts": 29
     },
     "dakota joshua": {
       "role": "skater",
-      "gp": 20,
+      "gp": 21,
       "g": 2,
       "a": 1,
       "pts": 3
     },
     "darren raddysh": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 3,
-      "a": 22,
-      "pts": 25
+      "a": 23,
+      "pts": 26
     },
     "jack roslovic": {
       "role": "skater",
-      "gp": 35,
-      "g": 11,
+      "gp": 36,
+      "g": 12,
       "a": 15,
-      "pts": 26
+      "pts": 27
     },
     "auston matthews": {
       "role": "skater",
-      "gp": 38,
-      "g": 16,
-      "a": 22,
-      "pts": 38
+      "gp": 39,
+      "g": 17,
+      "a": 23,
+      "pts": 40
     },
     "troy stecher": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 2,
       "a": 8,
       "pts": 10
     },
     "brandon duhaime": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 2,
       "a": 4,
       "pts": 6
@@ -5688,7 +5702,7 @@
     },
     "kirill marchenko": {
       "role": "skater",
-      "gp": 26,
+      "gp": 27,
       "g": 7,
       "a": 11,
       "pts": 18
@@ -5714,19 +5728,12 @@
       "a": 0,
       "pts": 1
     },
-    "nick blankenburg": {
-      "role": "skater",
-      "gp": 8,
-      "g": 1,
-      "a": 0,
-      "pts": 1
-    },
     "easton cowan": {
       "role": "skater",
-      "gp": 38,
+      "gp": 39,
       "g": 10,
-      "a": 12,
-      "pts": 22
+      "a": 13,
+      "pts": 23
     },
     "cole mcward": {
       "role": "skater",
@@ -5737,23 +5744,23 @@
     },
     "ben danford": {
       "role": "skater",
-      "gp": 5,
+      "gp": 6,
       "g": 0,
       "a": 1,
       "pts": 1
     },
     "gavin mckenna": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 9,
       "a": 12,
       "pts": 21
     },
     "sergei bobrovsky": {
       "role": "goalie",
-      "gp": 19,
+      "gp": 20,
       "w": 3,
-      "l": 13,
+      "l": 14,
       "ot": 3,
       "so": 0,
       "g": 0,
