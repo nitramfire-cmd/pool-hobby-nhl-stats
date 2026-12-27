@@ -1,7 +1,7 @@
 {
   "seasonId": "20262027",
   "source": "api-web-club-stats",
-  "updatedAt": "2026-12-27T07:47:30.778Z",
+  "updatedAt": "2026-12-27T22:56:42.538Z",
   "skatersFetched": 855,
   "goaliesFetched": 87,
   "players": {
@@ -1298,8 +1298,8 @@
     },
     "spencer knight": {
       "role": "goalie",
-      "gp": 26,
-      "w": 10,
+      "gp": 27,
+      "w": 11,
       "l": 14,
       "ot": 1,
       "so": 0,
@@ -4509,9 +4509,9 @@
     },
     "joseph woll": {
       "role": "goalie",
-      "gp": 23,
+      "gp": 24,
       "w": 9,
-      "l": 11,
+      "l": 12,
       "ot": 3,
       "so": 1,
       "g": 0,
