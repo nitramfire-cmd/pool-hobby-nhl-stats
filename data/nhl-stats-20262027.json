@@ -1,7 +1,7 @@
 {
   "seasonId": "20262027",
   "source": "api-web-club-stats",
-  "updatedAt": "2026-12-30T08:39:38.641Z",
+  "updatedAt": "2026-12-31T00:30:23.943Z",
   "skatersFetched": 858,
   "goaliesFetched": 89,
   "players": {
@@ -3628,49 +3628,49 @@
     },
     "brayden schenn": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 8,
-      "a": 14,
-      "pts": 22
+      "a": 15,
+      "pts": 23
     },
     "casey cizikas": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 2,
       "a": 6,
       "pts": 8
     },
     "ondrej palat": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 5,
       "a": 7,
       "pts": 12
     },
     "jean gabriel pageau": {
       "role": "skater",
-      "gp": 36,
-      "g": 4,
+      "gp": 37,
+      "g": 5,
       "a": 10,
-      "pts": 14
+      "pts": 15
     },
     "scott mayfield": {
       "role": "skater",
-      "gp": 17,
+      "gp": 18,
       "g": 0,
-      "a": 1,
-      "pts": 1
+      "a": 2,
+      "pts": 2
     },
     "adam pelech": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 2,
-      "a": 4,
-      "pts": 6
+      "a": 5,
+      "pts": 7
     },
     "ben hutton": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 2,
       "a": 5,
       "pts": 7
@@ -3691,7 +3691,7 @@
     },
     "ryan pulock": {
       "role": "skater",
-      "gp": 17,
+      "gp": 18,
       "g": 0,
       "a": 4,
       "pts": 4
@@ -3705,21 +3705,21 @@
     },
     "pierre engvall": {
       "role": "skater",
-      "gp": 5,
+      "gp": 6,
       "g": 0,
       "a": 1,
       "pts": 1
     },
     "mathew barzal": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 4,
       "a": 10,
       "pts": 14
     },
     "logan stanley": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 1,
       "a": 9,
       "pts": 10
@@ -3733,21 +3733,21 @@
     },
     "kyle maclean": {
       "role": "skater",
-      "gp": 12,
+      "gp": 13,
       "g": 2,
       "a": 0,
       "pts": 2
     },
     "simon holmstrom": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 13,
       "a": 13,
       "pts": 26
     },
     "matias maccelli": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 5,
       "a": 11,
       "pts": 16
@@ -3761,10 +3761,10 @@
     },
     "emil heineman": {
       "role": "skater",
-      "gp": 39,
-      "g": 5,
+      "gp": 40,
+      "g": 6,
       "a": 10,
-      "pts": 15
+      "pts": 16
     },
     "matthew kessel": {
       "role": "skater",
@@ -3775,7 +3775,7 @@
     },
     "quinn finley": {
       "role": "skater",
-      "gp": 8,
+      "gp": 9,
       "g": 4,
       "a": 2,
       "pts": 6
@@ -3789,14 +3789,14 @@
     },
     "matthew schaefer": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 13,
-      "a": 23,
-      "pts": 36
+      "a": 24,
+      "pts": 37
     },
     "victor eklund": {
       "role": "skater",
-      "gp": 39,
+      "gp": 40,
       "g": 9,
       "a": 9,
       "pts": 18
@@ -3814,9 +3814,9 @@
     },
     "ilya sorokin": {
       "role": "goalie",
-      "gp": 26,
+      "gp": 27,
       "w": 14,
-      "l": 8,
+      "l": 9,
       "ot": 3,
       "so": 1,
       "g": 0,
@@ -6418,7 +6418,7 @@
     },
     "alex ovechkin": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 3,
       "a": 10,
       "pts": 13
@@ -6446,10 +6446,10 @@
     },
     "tom wilson": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 5,
-      "a": 9,
-      "pts": 14
+      "a": 10,
+      "pts": 15
     },
     "jonny brodzinski": {
       "role": "skater",
@@ -6460,56 +6460,56 @@
     },
     "alex tuch": {
       "role": "skater",
-      "gp": 36,
-      "g": 19,
+      "gp": 37,
+      "g": 20,
       "a": 10,
-      "pts": 29
+      "pts": 30
     },
     "dylan strome": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 8,
       "a": 22,
       "pts": 30
     },
     "anthony beauvillier": {
       "role": "skater",
-      "gp": 35,
+      "gp": 36,
       "g": 4,
       "a": 7,
       "pts": 11
     },
     "matt roy": {
       "role": "skater",
-      "gp": 30,
+      "gp": 31,
       "g": 3,
       "a": 9,
       "pts": 12
     },
     "jakob chychrun": {
       "role": "skater",
-      "gp": 25,
+      "gp": 26,
       "g": 4,
       "a": 13,
       "pts": 17
     },
     "jordan kyrou": {
       "role": "skater",
-      "gp": 24,
+      "gp": 25,
       "g": 6,
       "a": 10,
       "pts": 16
     },
     "pierre luc dubois": {
       "role": "skater",
-      "gp": 31,
-      "g": 8,
-      "a": 12,
-      "pts": 20
+      "gp": 32,
+      "g": 10,
+      "a": 13,
+      "pts": 23
     },
     "vincent desharnais": {
       "role": "skater",
-      "gp": 21,
+      "gp": 22,
       "g": 0,
       "a": 7,
       "pts": 7
@@ -6523,14 +6523,14 @@
     },
     "martin fehervary": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 0,
-      "a": 9,
-      "pts": 9
+      "a": 10,
+      "pts": 10
     },
     "rasmus sandin": {
       "role": "skater",
-      "gp": 9,
+      "gp": 10,
       "g": 2,
       "a": 3,
       "pts": 5
@@ -6544,21 +6544,21 @@
     },
     "aliaksei protas": {
       "role": "skater",
-      "gp": 36,
-      "g": 6,
-      "a": 15,
-      "pts": 21
+      "gp": 37,
+      "g": 7,
+      "a": 16,
+      "pts": 23
     },
     "justin sourdif": {
       "role": "skater",
-      "gp": 34,
+      "gp": 35,
       "g": 5,
       "a": 7,
       "pts": 12
     },
     "ivan miroshnichenko": {
       "role": "skater",
-      "gp": 13,
+      "gp": 14,
       "g": 2,
       "a": 3,
       "pts": 5
@@ -6572,24 +6572,24 @@
     },
     "ryan leonard": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 14,
       "a": 17,
       "pts": 31
     },
     "cole hutson": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 14,
-      "a": 20,
-      "pts": 34
+      "a": 21,
+      "pts": 35
     },
     "ilya protas": {
       "role": "skater",
-      "gp": 36,
+      "gp": 37,
       "g": 7,
-      "a": 13,
-      "pts": 20
+      "a": 15,
+      "pts": 22
     },
     "charlie lindgren": {
       "role": "goalie",
@@ -6604,8 +6604,8 @@
     },
     "logan thompson": {
       "role": "goalie",
-      "gp": 29,
-      "w": 17,
+      "gp": 30,
+      "w": 18,
       "l": 10,
       "ot": 0,
       "so": 3,
